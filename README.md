@@ -14,7 +14,6 @@ Here are some ideas to get you started:
 - ⚡ Fun fact: ...
 -->
 
-# Kellie Peters
 ## Welcome 👋
 - 📫 How to reach me: bladerunner711@yahoo.com
 
@@ -22,10 +21,6 @@ Here are some ideas to get you started:
 
 ## 🚀 Featured Projects
 
-A selection of projects showcasing my experience in software development, automation, and quality engineering.
-
-| Project | Description | Technologies |
-|---|---|---|
 | Project | Description | Technologies |
 |---|---|---|
 | [**Client Website**](https://github.com/KelliePeters/SynergyMediation) | Designed and developed a responsive website for a client that's hosted on AWS, managing EC2 infrastructure, Route 53 DNS, and CloudWatch monitoring to maintain availability and operational reliability.. | Node.js, Bootstrap, HTML, CSS |
