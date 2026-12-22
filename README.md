@@ -24,7 +24,7 @@ Here are some ideas to get you started:
 | Project | Description | Technologies |
 |---|---|---|
 | [**Client Website**](https://github.com/KelliePeters/SynergyMediation) | Designed and developed a responsive website for a client that's hosted on AWS, managing EC2 infrastructure, Route 53 DNS, and CloudWatch monitoring to maintain availability and operational reliability.. | Node.js, Bootstrap, HTML, CSS |
-| **Full-Stack Application** | Personal full-stack application demonstrating end-to-end development. | TypeScript, [add technologies] |
+| [**Full-Stack Project**](https://github.com/KelliePeters/grazioso_shelter) | Full-stack project for a class that demonstrates an end to end approach. | MongoDB, Python, Pymongo, Dash framework, Jupyter Notebook |
 
 
 ---
